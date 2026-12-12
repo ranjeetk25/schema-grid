@@ -9,7 +9,7 @@
     "url": "git+https://github.com/ranjeetk25/schema-grid.git",
     "directory": "packages/core"
   },
-  "homepage": "https://github.com/ranjeetk25/schema-grid/tree/main/packages/core#readme",
+  "homepage": "https://oss.ranjeetkumar.org/schema-grid/core/",
   "bugs": {
     "url": "https://github.com/ranjeetk25/schema-grid/issues"
   },

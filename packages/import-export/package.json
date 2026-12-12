@@ -9,7 +9,7 @@
     "url": "git+https://github.com/ranjeetk25/schema-grid.git",
     "directory": "packages/import-export"
   },
-  "homepage": "https://github.com/ranjeetk25/schema-grid/tree/main/packages/import-export#readme",
+  "homepage": "https://oss.ranjeetkumar.org/schema-grid/io/",
   "bugs": {
     "url": "https://github.com/ranjeetk25/schema-grid/issues"
   },

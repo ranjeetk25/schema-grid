@@ -9,7 +9,7 @@
     "url": "git+https://github.com/ranjeetk25/schema-grid.git",
     "directory": "packages/ag-grid"
   },
-  "homepage": "https://github.com/ranjeetk25/schema-grid/tree/main/packages/ag-grid#readme",
+  "homepage": "https://oss.ranjeetkumar.org/schema-grid/ag-grid/",
   "bugs": {
     "url": "https://github.com/ranjeetk25/schema-grid/issues"
   },

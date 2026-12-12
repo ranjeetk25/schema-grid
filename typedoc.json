@@ -1,0 +1,26 @@
+{
+  "$schema": "https://typedoc.org/schema.json",
+  "entryPointStrategy": "packages",
+  "entryPoints": [
+    "packages/core",
+    "packages/import-export",
+    "packages/server",
+    "packages/ag-grid",
+    "packages/ui-mantine",
+    "packages/ui-shadcn"
+  ],
+  "packageOptions": {
+    "entryPoints": ["src/index.ts"],
+    "skipErrorChecking": true,
+    "excludePrivate": true,
+    "excludeInternal": true
+  },
+  "plugin": ["typedoc-plugin-markdown"],
+  "out": "docs/api",
+  "readme": "none",
+  "skipErrorChecking": true,
+  "excludePrivate": true,
+  "excludeInternal": true,
+  "hidePageHeader": true,
+  "useCodeBlocks": true
+}

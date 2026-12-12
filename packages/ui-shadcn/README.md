@@ -293,3 +293,15 @@ Known gaps:
 - `.xls` import is not supported in either kit (`io` reads CSV and `.xlsx`).
 - ag-grid's `DraftColumn` and `AddColumnPosition` types are derived locally from `SchemaGridProps` until
   ag-grid exports them.
+
+## Documentation & Live Demos
+
+- Docs & API reference: https://oss.ranjeetkumar.org/schema-grid/ui-shadcn/
+- Live Storybooks: [Mantine](https://oss.ranjeetkumar.org/demos/mantine/) · [shadcn/ui](https://oss.ranjeetkumar.org/demos/shadcn/)
+- Contributing: [CONTRIBUTING.md](../../CONTRIBUTING.md)
+- Security: [SECURITY.md](../../SECURITY.md)
+- Changelog: [CHANGELOG.md](./CHANGELOG.md)
+
+## License
+
+[MIT](../../LICENSE) © 2026 Masai School

@@ -9,7 +9,7 @@
     "url": "git+https://github.com/ranjeetk25/schema-grid.git",
     "directory": "packages/ui-mantine"
   },
-  "homepage": "https://github.com/ranjeetk25/schema-grid/tree/main/packages/ui-mantine#readme",
+  "homepage": "https://oss.ranjeetkumar.org/schema-grid/ui-mantine/",
   "bugs": {
     "url": "https://github.com/ranjeetk25/schema-grid/issues"
   },

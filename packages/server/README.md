@@ -646,3 +646,14 @@ is exported from `./ddl` and, for convenience, `./drizzle`.
 - **Wire.** `setCellColors` is routed by `defineGrid` / `createGridRegistry` and every adapter like any other
   op (501 when the source lacks it); see [`docs/wire-contract.md`](../../docs/wire-contract.md#cell-colors-v04).
 
+## Documentation & Live Demos
+
+- Docs & API reference: https://oss.ranjeetkumar.org/schema-grid/server/
+- Live Storybooks: [Mantine](https://oss.ranjeetkumar.org/demos/mantine/) · [shadcn/ui](https://oss.ranjeetkumar.org/demos/shadcn/)
+- Contributing: [CONTRIBUTING.md](../../CONTRIBUTING.md)
+- Security: [SECURITY.md](../../SECURITY.md)
+- Changelog: [CHANGELOG.md](./CHANGELOG.md)
+
+## License
+
+[MIT](../../LICENSE) © 2026 Masai School

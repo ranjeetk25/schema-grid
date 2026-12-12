@@ -49,3 +49,15 @@ const remote = createRemoteDataSource(async (op, input) => unwrapWireResult(awai
 Full list of codes, statuses and the HTTP binding: [`docs/wire-contract.md`](../../docs/wire-contract.md).
 Ready-made HTTP pieces: `@ranjeetk25/schema-grid-server/http` (server) and `createHttpDataSource` in
 `@ranjeetk25/schema-grid-ag-grid` (browser).
+
+## Documentation & Live Demos
+
+- Docs & API reference: https://oss.ranjeetkumar.org/schema-grid/core/
+- Live Storybooks: [Mantine](https://oss.ranjeetkumar.org/demos/mantine/) · [shadcn/ui](https://oss.ranjeetkumar.org/demos/shadcn/)
+- Contributing: [CONTRIBUTING.md](../../CONTRIBUTING.md)
+- Security: [SECURITY.md](../../SECURITY.md)
+- Changelog: [CHANGELOG.md](./CHANGELOG.md)
+
+## License
+
+[MIT](../../LICENSE) © 2026 Masai School

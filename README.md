@@ -24,6 +24,7 @@ All packages are released together and always share one version.
 | [`@ranjeetk25/schema-grid-server`](packages/server) | [![npm](https://img.shields.io/npm/v/@ranjeetk25/schema-grid-server)](https://www.npmjs.com/package/@ranjeetk25/schema-grid-server) | Drizzle/MySQL data source, permissions, change feed, HTTP adapters |
 | [`@ranjeetk25/schema-grid-ag-grid`](packages/ag-grid) | [![npm](https://img.shields.io/npm/v/@ranjeetk25/schema-grid-ag-grid)](https://www.npmjs.com/package/@ranjeetk25/schema-grid-ag-grid) | `<SchemaGrid>` on AG Grid Community: column compiler, editors, range selection, clipboard, fill handle |
 | [`@ranjeetk25/schema-grid-ui-mantine`](packages/ui-mantine) | [![npm](https://img.shields.io/npm/v/@ranjeetk25/schema-grid-ui-mantine)](https://www.npmjs.com/package/@ranjeetk25/schema-grid-ui-mantine) | Mantine v8 editors, filter/column builders, import wizard, export dialog |
+| [`@ranjeetk25/schema-grid-ui-shadcn`](packages/ui-shadcn) | [![npm](https://img.shields.io/npm/v/@ranjeetk25/schema-grid-ui-shadcn)](https://www.npmjs.com/package/@ranjeetk25/schema-grid-ui-shadcn) | shadcn/ui (Radix + Tailwind v4) editors, filter/column builders, import wizard, export dialog |
 
 ## Quick start
 
@@ -49,8 +50,7 @@ const dataSource = createHttpDataSource({ baseUrl: "/api/grid" }); // served by 
 For peer dependency ranges, server wiring, CSS and CI notes, see
 [docs/consuming.md](docs/consuming.md).
 
-**Storybook:** <https://ranjeetk25.github.io/schema-grid/> (once Pages is
-enabled; see [docs/releasing.md](docs/releasing.md#d-make-the-repository-public))
+**Documentation & Live Storybook:** <https://oss.ranjeetkumar.org/schema-grid/> (Mantine: `/demos/mantine/`, shadcn/ui: `/demos/shadcn/`)
 
 ## Development
 
@@ -65,6 +65,7 @@ bun run dev:api        # demo API (needs `bun run db:up` for MySQL)
 ```
 
 - Contributing and changesets: [CONTRIBUTING.md](CONTRIBUTING.md)
+- Security policy: [SECURITY.md](SECURITY.md)
 - Releasing to npm: [docs/releasing.md](docs/releasing.md)
 - Design spec: `docs/superpowers/specs/`; wire contract:
   [docs/wire-contract.md](docs/wire-contract.md)

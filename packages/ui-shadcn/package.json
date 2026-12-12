@@ -9,7 +9,7 @@
     "url": "git+https://github.com/ranjeetk25/schema-grid.git",
     "directory": "packages/ui-shadcn"
   },
-  "homepage": "https://github.com/ranjeetk25/schema-grid/tree/main/packages/ui-shadcn#readme",
+  "homepage": "https://oss.ranjeetkumar.org/schema-grid/ui-shadcn/",
   "bugs": {
     "url": "https://github.com/ranjeetk25/schema-grid/issues"
   },

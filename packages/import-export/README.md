@@ -98,3 +98,15 @@ with a core option accessor if core exports one.
 Import applies its own unknown-option policy (`unknownOptions: "create" | "reject"`) to
 select, creatableSelect and multiSelect columns, independent of each column's
 `allowCreate` setting; other types' `pendingOptions` are honoured through the same policy.
+
+## Documentation & Live Demos
+
+- Docs & API reference: https://oss.ranjeetkumar.org/schema-grid/io/
+- Live Storybooks: [Mantine](https://oss.ranjeetkumar.org/demos/mantine/) · [shadcn/ui](https://oss.ranjeetkumar.org/demos/shadcn/)
+- Contributing: [CONTRIBUTING.md](../../CONTRIBUTING.md)
+- Security: [SECURITY.md](../../SECURITY.md)
+- Changelog: [CHANGELOG.md](./CHANGELOG.md)
+
+## License
+
+[MIT](../../LICENSE) © 2026 Masai School

@@ -256,3 +256,15 @@ resolves `"nothing"` without a toast when every cell was painted.
 `@ranjeetk25/schema-grid-core`, `-ag-grid` and `-io` are consumed only through
 `src/internal/{core,grid,io}-contracts.ts`. All three are real re-exports
 plus a few local helpers for gaps (and, for ag-grid, the widget adapters).
+
+## Documentation & Live Demos
+
+- Docs & API reference: https://oss.ranjeetkumar.org/schema-grid/ui-mantine/
+- Live Storybooks: [Mantine](https://oss.ranjeetkumar.org/demos/mantine/) · [shadcn/ui](https://oss.ranjeetkumar.org/demos/shadcn/)
+- Contributing: [CONTRIBUTING.md](../../CONTRIBUTING.md)
+- Security: [SECURITY.md](../../SECURITY.md)
+- Changelog: [CHANGELOG.md](./CHANGELOG.md)
+
+## License
+
+[MIT](../../LICENSE) © 2026 Masai School

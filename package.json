@@ -15,6 +15,7 @@
     "version": "changeset version && bun install --lockfile-only",
     "release": "bun run build && bun scripts/verify-pack.ts && bun scripts/prepare-publish.ts --write && bun scripts/prepare-publish.ts --check && changeset publish",
     "verify:pack": "bun scripts/verify-pack.ts",
+    "docs:api": "typedoc",
     "db:up": "docker compose up -d --wait mysql",
     "db:down": "docker compose down",
     "dev:api": "bun run --cwd apps/demo-api dev",
@@ -27,19 +28,22 @@
     "e2e:shadcn": "bun run --cwd apps/storybook-shadcn e2e"
   },
   "devDependencies": {
-    "typescript": "^5.6.0",
-    "tsup": "^8.0.0",
-    "vitest": "^3.0.0",
-    "@vitest/coverage-v8": "^3.0.0",
     "@biomejs/biome": "^1.9.0",
     "@changesets/cli": "^2.27.0",
+    "@testing-library/jest-dom": "^6.5.0",
+    "@testing-library/react": "^16.0.0",
     "@types/node": "^22.0.0",
     "@types/react": "^18.3.0",
+    "@vitest/coverage-v8": "^3.0.0",
+    "jsdom": "^25.0.0",
+    "publint": "^0.3.25",
     "react": "^18.3.0",
     "react-dom": "^18.3.0",
-    "@testing-library/react": "^16.0.0",
-    "@testing-library/jest-dom": "^6.5.0",
-    "jsdom": "^25.0.0"
+    "tsup": "^8.0.0",
+    "typedoc": "^0.28.20",
+    "typedoc-plugin-markdown": "^4.14.1",
+    "typescript": "^5.6.0",
+    "vitest": "^3.0.0"
   },
   "trustedDependencies": [
     "@biomejs/biome"
